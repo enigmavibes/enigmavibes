@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm enn 👋
+# Hey, I'm enigma 👋
 
 **I build developer tools and small things that make coding more fun.**<br>
 Currently obsessed with AI coding agents and what they say about how we work.
