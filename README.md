@@ -5,13 +5,13 @@
 **I build developer tools and small things that make coding more fun.**<br>
 Currently obsessed with AI coding agents and what they say about how we work.
 
-[![vibe-wrapped](https://img.shields.io/badge/NEW-vibe--wrapped-ff2e93?style=for-the-badge)](https://github.com/enn102567/vibe-wrapped)
+[![vibe-wrapped](https://img.shields.io/badge/NEW-vibe--wrapped-ff2e93?style=for-the-badge)](https://github.com/enigmavibes/vibe-wrapped)
 
 </div>
 
 ---
 
-### ✦ Featured: [vibe-wrapped](https://github.com/enn102567/vibe-wrapped)
+### ✦ Featured: [vibe-wrapped](https://github.com/enigmavibes/vibe-wrapped)
 
 > Spotify Wrapped, but for your AI coding agents.
 
@@ -19,12 +19,12 @@ Turns your local Claude Code & Codex history into an animated year-in-review sto
 Zero dependencies, 100% offline.
 
 ```bash
-npx github:enn102567/vibe-wrapped
+npx github:enigmavibes/vibe-wrapped
 ```
 
-<a href="https://github.com/enn102567/vibe-wrapped"><img src="https://raw.githubusercontent.com/enn102567/vibe-wrapped/main/assets/preview.png" alt="vibe-wrapped preview" width="100%"></a>
+<a href="https://github.com/enigmavibes/vibe-wrapped"><img src="https://raw.githubusercontent.com/enigmavibes/vibe-wrapped/main/assets/preview.png" alt="vibe-wrapped preview" width="100%"></a>
 
-**[▶ Live demo](https://enn102567.github.io/vibe-wrapped/)** · **[⭐ Star it](https://github.com/enn102567/vibe-wrapped)** · **[💡 Suggest a persona](https://github.com/enn102567/vibe-wrapped/issues/new?template=persona-idea.md)**
+**[▶ Live demo](https://enigmavibes.github.io/vibe-wrapped/)** · **[⭐ Star it](https://github.com/enigmavibes/vibe-wrapped)** · **[💡 Suggest a persona](https://github.com/enigmavibes/vibe-wrapped/issues/new?template=persona-idea.md)**
 
 ---
 
