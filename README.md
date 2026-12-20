@@ -30,6 +30,24 @@
 
 ### ✦ Projects
 
+### [skillforge](https://github.com/enigmavibes/skillforge)
+
+> A fast, model-agnostic library of AI skills across 100+ domains.
+
+Search, compose and load portable expert skills into **any** LLM — Claude, GPT, Gemini or local. 105+ skills, instant local search, model-agnostic rendering, zero dependencies.
+
+[![npm](https://img.shields.io/npm/v/@enigmavibes/skillforge?style=flat-square&color=8b5cf6&label=npm)](https://www.npmjs.com/package/@enigmavibes/skillforge)
+[![CI](https://img.shields.io/github/actions/workflow/status/enigmavibes/skillforge/ci.yml?style=flat-square&label=CI)](https://github.com/enigmavibes/skillforge/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/enigmavibes/skillforge?style=flat-square&color=a970ff)](https://github.com/enigmavibes/skillforge/releases)
+
+```bash
+npx @enigmavibes/skillforge search "optimize dockerfile"
+```
+
+<a href="https://github.com/enigmavibes/skillforge"><img src="https://raw.githubusercontent.com/enigmavibes/skillforge/main/docs/og.png" alt="skillforge banner" width="100%"></a>
+
+**[🌐 Website](https://enigmavibes.github.io/skillforge/)** · **[📦 npm](https://www.npmjs.com/package/@enigmavibes/skillforge)** · **[Repository](https://github.com/enigmavibes/skillforge)**
+
 ### [specter](https://github.com/enigmavibes/specter)
 
 > One CLI for authorized pentesting, OSINT &amp; defensive security.
@@ -69,7 +87,7 @@ npx @enigmavibes/vibe-wrapped
 
 ### 🤝 Open source
 
-Contributions are welcome on both projects — new modules, OSINT sources, agent sources, translations. Start with a good first issue on [specter](https://github.com/enigmavibes/specter/labels/good%20first%20issue) or [vibe-wrapped](https://github.com/enigmavibes/vibe-wrapped/labels/good%20first%20issue).
+Contributions are welcome across all projects — new skills, modules, OSINT sources, agent sources, translations. Start with a good first issue on [skillforge](https://github.com/enigmavibes/skillforge/labels/good%20first%20issue), [specter](https://github.com/enigmavibes/specter/labels/good%20first%20issue) or [vibe-wrapped](https://github.com/enigmavibes/vibe-wrapped/labels/good%20first%20issue).
 
 <div align="center">
 
