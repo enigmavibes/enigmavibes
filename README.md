@@ -28,7 +28,27 @@
 
 ---
 
-### ✦ Featured project: [vibe-wrapped](https://github.com/enigmavibes/vibe-wrapped)
+### ✦ Projects
+
+### [specter](https://github.com/enigmavibes/specter)
+
+> One CLI for authorized pentesting, OSINT &amp; defensive security.
+
+OSINT, recon, subdomain &amp; content discovery, credential testing and security audits — a single cross-platform tool, zero dependencies, scope-gated by design (authorized use only).
+
+[![npm](https://img.shields.io/npm/v/@enigmavibes/specter?style=flat-square&color=8a4bff&label=npm)](https://www.npmjs.com/package/@enigmavibes/specter)
+[![CI](https://img.shields.io/github/actions/workflow/status/enigmavibes/specter/ci.yml?style=flat-square&label=CI)](https://github.com/enigmavibes/specter/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/enigmavibes/specter?style=flat-square&color=a970ff)](https://github.com/enigmavibes/specter/releases)
+
+```bash
+npx @enigmavibes/specter osint example.com
+```
+
+<a href="https://github.com/enigmavibes/specter"><img src="https://raw.githubusercontent.com/enigmavibes/specter/main/assets/banner.png" alt="specter banner" width="100%"></a>
+
+**[🌐 Website](https://enigmavibes.github.io/specter/)** · **[📦 npm](https://www.npmjs.com/package/@enigmavibes/specter)** · **[Repository](https://github.com/enigmavibes/specter)**
+
+### [vibe-wrapped](https://github.com/enigmavibes/vibe-wrapped)
 
 > Spotify Wrapped, but for your AI coding agents.
 
@@ -49,7 +69,7 @@ npx @enigmavibes/vibe-wrapped
 
 ### 🤝 Open source
 
-Contributions are welcome on vibe-wrapped: new agent sources, translations, achievements. Start with a [good first issue](https://github.com/enigmavibes/vibe-wrapped/labels/good%20first%20issue) or say hi in [Discussions](https://github.com/enigmavibes/vibe-wrapped/discussions).
+Contributions are welcome on both projects — new modules, OSINT sources, agent sources, translations. Start with a good first issue on [specter](https://github.com/enigmavibes/specter/labels/good%20first%20issue) or [vibe-wrapped](https://github.com/enigmavibes/vibe-wrapped/labels/good%20first%20issue).
 
 <div align="center">
 
