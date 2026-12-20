@@ -32,19 +32,19 @@
 
 ### [skillforge](https://github.com/enigmavibes/skillforge)
 
-> A fast, model-agnostic library of AI skills across 100+ domains.
+> Expert skills for every AI — 129 deep Agent Skills, one command.
 
-Search, compose and load portable expert skills into **any** LLM — Claude, GPT, Gemini or local. 105+ skills, instant local search, model-agnostic rendering, zero dependencies.
+Install any skill, domain or pack into Claude Code, Codex, Copilot, Cursor, Gemini, Windsurf, Zed and 16 more AI tools — or download it for any chat AI. 129 expert playbooks across 15 domains, zero dependencies.
 
 [![npm](https://img.shields.io/npm/v/@enigmavibes/skillforge?style=flat-square&color=8b5cf6&label=npm)](https://www.npmjs.com/package/@enigmavibes/skillforge)
 [![CI](https://img.shields.io/github/actions/workflow/status/enigmavibes/skillforge/ci.yml?style=flat-square&label=CI)](https://github.com/enigmavibes/skillforge/actions/workflows/ci.yml)
 [![release](https://img.shields.io/github/v/release/enigmavibes/skillforge?style=flat-square&color=a970ff)](https://github.com/enigmavibes/skillforge/releases)
 
 ```bash
-npx @enigmavibes/skillforge search "optimize dockerfile"
+npx @enigmavibes/skillforge add pack:fullstack-web
 ```
 
-<a href="https://github.com/enigmavibes/skillforge"><img src="https://raw.githubusercontent.com/enigmavibes/skillforge/main/docs/og.png" alt="skillforge banner" width="100%"></a>
+<a href="https://github.com/enigmavibes/skillforge"><img src="https://raw.githubusercontent.com/enigmavibes/skillforge/main/assets/og.png" alt="skillforge banner" width="100%"></a>
 
 **[🌐 Website](https://enigmavibes.github.io/skillforge/)** · **[📦 npm](https://www.npmjs.com/package/@enigmavibes/skillforge)** · **[Repository](https://github.com/enigmavibes/skillforge)**
 
