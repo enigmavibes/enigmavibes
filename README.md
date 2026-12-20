@@ -32,7 +32,12 @@
 
 > Spotify Wrapped, but for your AI coding agents.
 
-Turns your local Claude Code & Codex history into an animated year-in-review story and a shareable card. Zero dependencies, 100% offline.
+Turns your local Claude Code & Codex history into an animated year-in-review story and a shareable card. Zero dependencies, 100% offline, in English and French.
+
+[![npm](https://img.shields.io/npm/v/@enigmavibes/vibe-wrapped?style=flat-square&color=ff2e93&label=npm)](https://www.npmjs.com/package/@enigmavibes/vibe-wrapped)
+[![CI](https://img.shields.io/github/actions/workflow/status/enigmavibes/vibe-wrapped/ci.yml?style=flat-square&label=CI)](https://github.com/enigmavibes/vibe-wrapped/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/enigmavibes/vibe-wrapped?style=flat-square&color=7b2fff)](https://github.com/enigmavibes/vibe-wrapped/releases)
+[![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/enigmavibes/vibe-wrapped/blob/main/LICENSE)
 
 ```bash
 npx @enigmavibes/vibe-wrapped
@@ -40,7 +45,11 @@ npx @enigmavibes/vibe-wrapped
 
 <a href="https://github.com/enigmavibes/vibe-wrapped"><img src="https://raw.githubusercontent.com/enigmavibes/vibe-wrapped/main/assets/preview.png" alt="vibe-wrapped preview" width="100%"></a>
 
-**[▶ Live demo](https://enigmavibes.github.io/vibe-wrapped/)** · **[Repository](https://github.com/enigmavibes/vibe-wrapped)**
+**[🌐 Website](https://enigmavibes.github.io/vibe-wrapped/)** · **[▶ Live demo](https://enigmavibes.github.io/vibe-wrapped/demo/)** · **[📦 npm](https://www.npmjs.com/package/@enigmavibes/vibe-wrapped)** · **[Repository](https://github.com/enigmavibes/vibe-wrapped)**
+
+### 🤝 Open source
+
+Contributions are welcome on vibe-wrapped: new agent sources, translations, achievements. Start with a [good first issue](https://github.com/enigmavibes/vibe-wrapped/labels/good%20first%20issue) or say hi in [Discussions](https://github.com/enigmavibes/vibe-wrapped/discussions).
 
 <div align="center">
 
