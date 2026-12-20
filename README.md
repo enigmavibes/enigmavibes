@@ -35,7 +35,7 @@
 Turns your local Claude Code & Codex history into an animated year-in-review story and a shareable card. Zero dependencies, 100% offline.
 
 ```bash
-npx vibe-wrapped
+npx @enigmavibes/vibe-wrapped
 ```
 
 <a href="https://github.com/enigmavibes/vibe-wrapped"><img src="https://raw.githubusercontent.com/enigmavibes/vibe-wrapped/main/assets/preview.png" alt="vibe-wrapped preview" width="100%"></a>
